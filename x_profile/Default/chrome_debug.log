@@ -1,0 +1,9 @@
+[0407/100321.950:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.5c0accda.js (1)
+[0407/100321.990:ERROR:content\public\browser\web_contents_delegate.cc:302] WebContentsDelegate::CheckMediaAccessPermission: Not supported.
+[0407/100321.990:ERROR:content\public\browser\web_contents_delegate.cc:302] WebContentsDelegate::CheckMediaAccessPermission: Not supported.
+[0407/100322.117:INFO:CONSOLE:342] "[.WebGL-0x737400c90600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels", source: https://x.com/godofprompt/status/2041265656893489419 (342)
+[0407/100322.204:INFO:CONSOLE:0] "No available adapters.", source: https://x.com/godofprompt/status/2041265656893489419 (0)
+[0407/100322.224:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.5c0accda.js (1)
+[0407/100322.427:INFO:CONSOLE:82] "[GSI_LOGGER]: FedCM get() rejects with TypeError: Failed to execute 'get' on 'CredentialsContainer': Failed to read the 'identity' property from 'CredentialRequestOptions': Failed to read the 'mode' property from 'IdentityCredentialRequestOptions': The provided value 'widget' is not a valid enum value of type IdentityCredentialRequestOptionsMode.", source: https://accounts.google.com/gsi/client (82)
+[0407/100322.784:INFO:CONSOLE:81] "[GSI_LOGGER]: google.accounts.id.initialize() is called multiple times. This could cause unexpected behavior and only the last initialized instance will be used.", source: https://accounts.google.com/gsi/client (81)
+[0407/100323.376:INFO:CONSOLE:1] "Uncaught (in promise) Error: ApiError: https://api.x.com/graphql/h8VKYtrhiDbbWs-KUwMjtg/TweetResultsByRestIds HTTP-404 codes:[1003]", source: https://abs.twimg.com/responsive-web/client-web/main.6268274a.js (1)

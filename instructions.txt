@@ -1,0 +1,54 @@
+==========================================================
+X.com Scraper (Status + Article -> Markdown)
+==========================================================
+
+INSTALL:
+
+1. Install Python dependencies:
+   python -m pip install playwright markdownify beautifulsoup4 requests
+
+2. Install Playwright browser:
+   python -m playwright install chromium
+
+
+RUN:
+
+Basic usage:
+   python scrape.py "<x_url>"
+
+Examples:
+   python scrape.py "https://x.com/username/status/1234567890123456789"
+   python scrape.py "https://x.com/username/article/1234567890123456789"
+
+
+OPTIONAL (for logged-in content):
+
+Set environment variables:
+
+   PowerShell:
+   $env:X_PROFILE_DIR="C:\\path\\to\\profile"
+   $env:X_HEADLESS="0"
+
+   These two environment variables control how Playwright launches the browser for your scraper.
+   They are especially useful when:
+
+    . content requires login
+    . X blocks anonymous scraping
+    . you want to visually debug what the scraper is doing
+
+
+   Then run:
+   python scrape.py "<x_url>"
+
+This will open a browser once so you can log in.
+Future runs will reuse that session.
+
+
+OUTPUT:
+
+Creates a folder containing:
+- text.md           (Markdown export)
+- metadata.json     (basic metadata)
+- media/            (downloaded images)
+- debug_*.html      (only when extraction fails)
+

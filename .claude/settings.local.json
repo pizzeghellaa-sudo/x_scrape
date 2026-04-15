@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rmdir /s /q X)",
+      "Bash(python scrape.py \"https://x.com/akshay_pachaar/article/2035341800739877091\")",
+      "Bash(cd:*)",
+      "Bash(X_PROFILE_DIR=\"C:/Data/Developers/x_scrape/x_profile\" python scrape.py \"https://x.com/0x_kaize/status/2038286026284667239\")",
+      "Bash(X_PROFILE_DIR=\"C:/Data/Developers/x_scrape/x_profile\" python debug_extract.py)",
+      "Bash(python -c ':*)",
+      "Bash(rm:*)",
+      "Bash(X_PROFILE_DIR=\"C:/Data/Developers/x_scrape/x_profile\" python scrape.py \"https://x.com/godofprompt/status/2041265656893489419\")",
+      "Bash(X_PROFILE_DIR=\"C:/Data/Developers/x_scrape/x_profile\" PYTHONUTF8=1 python scrape.py \"https://x.com/godofprompt/status/2041265656893489419\")",
+      "Bash(PYTHONUTF8=1 X_PROFILE_DIR=\"C:/Data/Developers/x_scrape/x_profile\" python scrape.py \"https://x.com/godofprompt/status/2041265656893489419\")",
+      "Bash(ls:*)",
+      "Bash([ -f \"$dir/metadata.json\" ])",
+      "Skill(claude-md-management:revise-claude-md)"
+    ]
+  }
+}
