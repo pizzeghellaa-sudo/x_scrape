@@ -293,10 +293,10 @@ def choose_output_folder(url: str, title_hint: str) -> str:
     parsed = urlparse(url)
     tail = parsed.path.strip("/").split("/")[-1] if parsed.path.strip("/") else "item"
     base = sanitize_filename(title_hint or tail or "x_export", 70)
-    folder = base
+    folder = os.path.join("output", base)
     i = 2
     while os.path.exists(folder):
-        folder = f"{base}_{i}"
+        folder = os.path.join("output", f"{base}_{i}")
         i += 1
     ensure_dir(folder)
     return folder

@@ -1,0 +1,14 @@
+# Scraped output
+output/
+
+# Playwright profile (contains session cookies — never commit)
+x_profile/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Playwright internals
+.playwright-mcp/

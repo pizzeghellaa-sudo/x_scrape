@@ -60,16 +60,17 @@ A browser window opens — log in manually, then close it. The session is saved 
 
 ## Output
 
-Each scrape creates a folder named after the page title containing:
+Each scrape creates a folder under `output/` named after the page title:
 
 ```
-<Page Title>/
-├── <Page Title>.md     # Markdown export
-├── metadata.json       # Title, author, date, source URL, image list
-├── source_url.txt      # Original URL
-└── media/
-    ├── a3f9b2c1d4e5.jpg   # Content-hash named images
-    └── ...
+output/
+└── <Page Title>/
+    ├── <Page Title>.md     # Markdown export
+    ├── metadata.json       # Title, author, date, source URL, image list
+    ├── source_url.txt      # Original URL
+    └── media/
+        ├── a3f9b2c1d4e5.jpg   # Content-hash named images
+        └── ...
 ```
 
 On extraction failure a `debug_status_page.html` or `debug_article_page.html` is saved in the same folder for inspection.
